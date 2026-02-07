@@ -1,0 +1,65 @@
+# ===============================
+# BUILD / BIN / OBJ
+# ===============================
+bin/
+obj/
+**/bin/
+**/obj/
+
+# ===============================
+# USER / IDE FILES
+# ===============================
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ===============================
+# DOTNET
+# ===============================
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# ===============================
+# EF CORE
+# ===============================
+# Migrations are usually committed ✔
+# Uncomment if you do NOT want them
+# **/Migrations/
+
+# ===============================
+# APP SETTINGS (SECRETS)
+# ===============================
+appsettings.Development.json
+appsettings.Production.json
+appsettings.*.json
+
+# ===============================
+# ENV FILES
+# ===============================
+.env
+.env.*
+
+# ===============================
+# OS FILES
+# ===============================
+Thumbs.db
+.DS_Store
+ehthumbs.db
+Desktop.ini
+
+# ===============================
+# NODE (por si sumás frontend)
+# ===============================
+node_modules/
+
+# ===============================
+# PUBLISH
+# ===============================
+publish/
